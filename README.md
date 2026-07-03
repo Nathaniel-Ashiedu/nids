@@ -25,3 +25,16 @@ packets and detects suspicious traffic patterns in real time.
 ## Setup
 
 1. Create and activate a virtual environment:
+
+## Attack Simulation Results
+
+Tested against simulated attacks from an Ubuntu machine on the same network:
+
+| Attack Type | Tool Used | Result |
+|-------------|-----------|--------|
+| Port Scan | Nmap (`nmap -sS`) | ✅ Detected |
+| SYN Flood | hping3 (`hping3 -S --flood`) | ✅ Detected |
+| ARP Spoofing | arpspoof (dsniff) | ✅ Detected |
+| ICMP Flood | Scapy (local test) | ✅ Detected |
+
+Also detected 1,300+ real port scans from external IPs during live monitoring.
